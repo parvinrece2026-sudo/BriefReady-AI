@@ -2,7 +2,7 @@
 import { useState } from "react";
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:8000/analyze";
+const API_URL = `${import.meta.env.VITE_API_URL || ""}/analyze`;
 
 function createProjectBrief(data) {
   const confirmed = data.confirmed || [];
@@ -931,3 +931,4 @@ function App() {
 }
 
 export default App;
+
